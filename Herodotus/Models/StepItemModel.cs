@@ -2,8 +2,8 @@
  * Author: Nikolay Dvurechensky
  * Site: https://dvurechensky.pro/
  * Gmail: dvurechenskysoft@gmail.com
- * Last Updated: 22 декабря 2026 06:53:26
- * Version: 1.0.416
+ * Last Updated: 23 декабря 2026 06:53:18
+ * Version: 1.0.417
  */
 
 using Prism.Mvvm;
