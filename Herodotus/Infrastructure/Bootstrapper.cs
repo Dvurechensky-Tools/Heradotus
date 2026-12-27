@@ -2,8 +2,8 @@
  * Author: Nikolay Dvurechensky
  * Site: https://dvurechensky.pro/
  * Gmail: dvurechenskysoft@gmail.com
- * Last Updated: 26 декабря 2026 11:27:55
- * Version: 1.0.420
+ * Last Updated: 27 декабря 2026 06:53:16
+ * Version: 1.0.421
  */
 
 using Prism.DryIoc;
